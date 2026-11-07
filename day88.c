@@ -1,0 +1,9 @@
+#include <stdio.h>
+enum Colors{RED,GREEN,BLUE,YELLOW,BLACK};
+int main(){
+    char *names[]={"RED","GREEN","BLUE","YELLOW","BLACK"};
+    int i;
+    for(i=RED;i<=BLACK;i++)
+        printf("%s = %d\n",names[i],i);
+    return 0;
+}
